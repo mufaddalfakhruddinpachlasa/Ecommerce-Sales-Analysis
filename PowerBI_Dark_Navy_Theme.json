@@ -1,0 +1,7 @@
+{
+  "name": "Ecommerce Dark Navy Teal",
+  "dataColors": ["#16C7B7", "#4F8EF7", "#F5B942", "#F26B6B", "#9B8AFB", "#55B6D8"],
+  "background": "#101827",
+  "foreground": "#F4F7FB",
+  "tableAccent": "#16C7B7"
+}

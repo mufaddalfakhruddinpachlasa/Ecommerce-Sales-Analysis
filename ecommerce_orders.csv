@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Customer,City,Category,Product,Quantity,Unit_Price,Discount_Rate,Sales,Cost,Profit,Payment_Method
+ORD0001,2025-12-13,Customer_140,Pune,Electronics,Headphones,2,2078,0.05,3948.2,2913.11,1035.09,UPI
+ORD0002,2025-01-14,Customer_144,Ahmedabad,Beauty,Moisturizer,1,2041,0.05,1938.95,1289.11,649.84,Credit Card
+ORD0003,2025-03-23,Customer_109,Chennai,Beauty,Face Wash,5,2528,0.0,12640.0,8944.6,3695.4,Debit Card
+ORD0004,2025-07-03,Customer_089,Bengaluru,Home,Lamp,3,1087,0.0,3261.0,1936.96,1324.04,Net Banking
+ORD0005,2025-05-31,Customer_093,Chennai,Home,Bottle,5,1272,0.15,5406.0,3203.15,2202.85,Net Banking
+ORD0006,2025-04-30,Customer_026,Ahmedabad,Fashion,T-Shirt,2,6582,0.1,11847.6,10209.56,1638.04,Cash on Delivery
+ORD0007,2025-05-17,Customer_019,Jaipur,Home,Cookware,2,3282,0.1,5907.6,3563.28,2344.32,Net Banking
+ORD0008,2025-11-24,Customer_143,Delhi,Fashion,Shoes,4,3358,0.1,12088.8,10434.74,1654.06,Credit Card
+ORD0009,2025-02-03,Customer_055,Bengaluru,Home,Bottle,1,6844,0.1,6159.6,4108.79,2050.81,Net Banking
+ORD0010,2025-03-13,Customer_064,Chennai,Home,Lamp,4,7497,0.15,25489.8,15679.57,9810.23,Net Banking
+ORD0011,2025-02-16,Customer_013,Hyderabad,Home,Cookware,3,2046,0.05,5831.1,3884.48,1946.62,UPI
+ORD0012,2025-08-28,Customer_136,Hyderabad,Fashion,Shoes,5,770,0.15,3272.5,2288.77,983.73,Debit Card
+ORD0013,2025-08-21,Customer_001,Pune,Electronics,Headphones,3,1163,0.1,3140.1,2129.79,1010.31,Debit Card
+ORD0014,2025-03-24,Customer_139,Pune,Fashion,T-Shirt,5,5238,0.05,24880.5,13772.06,11108.44,Net Banking
+ORD0015,2025-06-07,Customer_062,Chennai,Electronics,Mouse,1,1166,0.1,1049.4,867.06,182.34,UPI
+ORD0016,2025-09-30,Customer_033,Mumbai,Fashion,T-Shirt,4,6934,0.0,27736.0,21450.89,6285.11,Credit Card
+ORD0017,2025-04-19,Customer_139,Pune,Beauty,Face Wash,5,7396,0.2,29584.0,22444.69,7139.31,Credit Card
+ORD0018,2025-05-07,Customer_058,Jaipur,Home,Cookware,4,7619,0.2,24380.8,18756.33,5624.47,UPI
+ORD0019,2025-11-20,Customer_016,Bengaluru,Home,Bottle,5,2054,0.0,10270.0,5148.33,5121.67,Credit Card
+ORD0020,2025-09-06,Customer_055,Jaipur,Electronics,Headphones,1,4461,0.05,4237.95,2513.97,1723.98,Net Banking
+ORD0021,2025-02-19,Customer_111,Bengaluru,Fashion,Bag,4,6865,0.15,23341.0,14749.4,8591.6,Debit Card
+ORD0022,2025-06-23,Customer_028,Chennai,Beauty,Perfume,1,5766,0.0,5766.0,2872.53,2893.47,Credit Card
+ORD0023,2025-05-08,Customer_020,Chennai,Fashion,Shoes,2,3706,0.05,7041.4,4177.13,2864.27,Cash on Delivery
+ORD0024,2025-09-06,Customer_124,Ahmedabad,Electronics,Headphones,1,7838,0.05,7446.1,4153.3,3292.8,Credit Card
+ORD0025,2025-08-21,Customer_074,Delhi,Beauty,Moisturizer,4,267,0.15,907.8,597.61,310.19,Cash on Delivery
+ORD0026,2025-10-05,Customer_016,Bengaluru,Beauty,Face Wash,3,2033,0.0,6099.0,3987.25,2111.75,Debit Card
+ORD0027,2025-09-18,Customer_021,Chennai,Electronics,Headphones,5,7781,0.2,31124.0,20511.88,10612.12,Credit Card
+ORD0028,2025-11-01,Customer_011,Bengaluru,Electronics,Headphones,4,1232,0.2,3942.4,2729.44,1212.96,Net Banking
+ORD0029,2025-07-22,Customer_034,Jaipur,Electronics,Smart Watch,3,1923,0.1,5192.1,3182.21,2009.89,Debit Card
+ORD0030,2025-02-21,Customer_019,Mumbai,Beauty,Sunscreen,1,4004,0.2,3203.2,3121.26,81.94,Net Banking
+ORD0031,2025-07-09,Customer_073,Delhi,Fashion,Jeans,3,7466,0.0,22398.0,16659.21,5738.79,Credit Card
+ORD0032,2025-03-10,Customer_068,Ahmedabad,Beauty,Sunscreen,5,2702,0.0,13510.0,10290.28,3219.72,UPI
+ORD0033,2025-04-15,Customer_068,Pune,Electronics,Keyboard,3,5204,0.05,14831.4,10854.77,3976.63,Net Banking
+ORD0034,2025-01-23,Customer_001,Ahmedabad,Beauty,Sunscreen,1,5446,0.15,4629.1,3969.07,660.03,Debit Card
+ORD0035,2025-02-27,Customer_020,Delhi,Fashion,Jeans,4,4769,0.15,16214.6,12366.44,3848.16,Credit Card
+ORD0036,2025-01-21,Customer_092,Delhi,Electronics,Mouse,4,1294,0.0,5176.0,2963.14,2212.86,Credit Card
+ORD0037,2025-03-21,Customer_061,Jaipur,Fashion,T-Shirt,5,7492,0.15,31841.0,28924.78,2916.22,Credit Card
+ORD0038,2025-07-30,Customer_064,Ahmedabad,Fashion,Bag,2,6283,0.1,11309.4,8981.12,2328.28,Debit Card
+ORD0039,2025-08-24,Customer_090,Hyderabad,Fashion,T-Shirt,1,7283,0.15,6190.55,3981.84,2208.71,Debit Card
+ORD0040,2025-02-05,Customer_072,Ahmedabad,Fashion,Shoes,2,3514,0.1,6325.2,3960.85,2364.35,Debit Card
+ORD0041,2025-05-16,Customer_010,Ahmedabad,Beauty,Sunscreen,1,7434,0.1,6690.6,3966.56,2724.04,UPI
+ORD0042,2025-10-23,Customer_049,Jaipur,Beauty,Sunscreen,4,5216,0.2,16691.2,10738.57,5952.63,Debit Card
+ORD0043,2025-12-10,Customer_051,Ahmedabad,Electronics,Smart Watch,5,7832,0.2,31328.0,26866.0,4462.0,Debit Card
+ORD0044,2025-06-03,Customer_130,Jaipur,Beauty,Moisturizer,5,2821,0.0,14105.0,9816.04,4288.96,Debit Card
+ORD0045,2025-12-07,Customer_098,Hyderabad,Beauty,Sunscreen,3,4791,0.05,13654.35,7726.24,5928.11,Credit Card
+ORD0046,2025-10-24,Customer_083,Ahmedabad,Home,Cookware,3,2600,0.05,7410.0,4749.94,2660.06,Cash on Delivery
+ORD0047,2025-05-26,Customer_132,Bengaluru,Beauty,Perfume,5,4126,0.05,19598.5,13980.03,5618.47,Net Banking
+ORD0048,2025-01-24,Customer_063,Bengaluru,Home,Bottle,3,2090,0.05,5956.5,3286.77,2669.73,Cash on Delivery
+ORD0049,2025-05-05,Customer_038,Hyderabad,Electronics,Smart Watch,5,1842,0.15,7828.5,5786.76,2041.74,UPI
+ORD0050,2025-10-13,Customer_064,Bengaluru,Electronics,Smart Watch,2,6837,0.2,10939.2,8469.2,2470.0,UPI
+ORD0051,2025-08-15,Customer_130,Chennai,Beauty,Face Wash,5,4828,0.2,19312.0,13885.07,5426.93,Cash on Delivery
+ORD0052,2025-05-22,Customer_134,Chennai,Beauty,Face Wash,4,2373,0.05,9017.4,6947.75,2069.65,Cash on Delivery
+ORD0053,2025-06-21,Customer_082,Chennai,Fashion,Jeans,1,6095,0.1,5485.5,3354.37,2131.13,Net Banking
+ORD0054,2025-02-02,Customer_107,Delhi,Electronics,Keyboard,2,3387,0.05,6435.3,4687.1,1748.2,Cash on Delivery
+ORD0055,2025-10-27,Customer_006,Hyderabad,Home,Cookware,1,1944,0.15,1652.4,1160.26,492.14,Net Banking
+ORD0056,2025-08-03,Customer_138,Ahmedabad,Beauty,Perfume,3,2696,0.15,6874.8,5953.05,921.75,Net Banking
+ORD0057,2025-06-22,Customer_104,Bengaluru,Fashion,Bag,3,3820,0.15,9741.0,5600.59,4140.41,Credit Card
+ORD0058,2025-02-12,Customer_110,Ahmedabad,Beauty,Face Wash,4,5098,0.2,16313.6,13844.13,2469.47,Credit Card
+ORD0059,2025-06-17,Customer_087,Ahmedabad,Beauty,Face Wash,3,3355,0.1,9058.5,5470.31,3588.19,Cash on Delivery
+ORD0060,2025-01-27,Customer_090,Pune,Home,Cookware,1,4102,0.0,4102.0,2890.71,1211.29,Credit Card
+ORD0061,2025-05-03,Customer_033,Ahmedabad,Electronics,Headphones,2,1883,0.0,3766.0,2509.67,1256.33,Cash on Delivery
+ORD0062,2025-11-07,Customer_030,Chennai,Electronics,Keyboard,3,6532,0.1,17636.4,10392.48,7243.92,Credit Card
+ORD0063,2025-04-12,Customer_020,Ahmedabad,Home,Bottle,3,4966,0.15,12663.3,8923.85,3739.45,Net Banking
+ORD0064,2025-10-17,Customer_011,Pune,Fashion,T-Shirt,5,6848,0.0,34240.0,24614.05,9625.95,Debit Card
+ORD0065,2025-08-04,Customer_126,Mumbai,Beauty,Sunscreen,5,5554,0.1,24993.0,13435.01,11557.99,UPI
+ORD0066,2025-11-30,Customer_070,Chennai,Beauty,Sunscreen,2,3817,0.05,7252.3,5344.86,1907.44,Net Banking
+ORD0067,2025-02-14,Customer_072,Hyderabad,Beauty,Perfume,5,2448,0.1,11016.0,9002.69,2013.31,Cash on Delivery
+ORD0068,2025-04-04,Customer_125,Hyderabad,Fashion,Bag,3,485,0.15,1236.75,1069.84,166.91,Credit Card
+ORD0069,2025-05-22,Customer_143,Jaipur,Home,Bedsheet,3,7461,0.2,17906.4,15452.22,2454.18,UPI
+ORD0070,2025-12-20,Customer_122,Bengaluru,Fashion,T-Shirt,4,4252,0.2,13606.4,12032.3,1574.1,Cash on Delivery
+ORD0071,2025-06-06,Customer_149,Mumbai,Beauty,Moisturizer,3,2065,0.15,5265.75,4259.29,1006.46,Debit Card
+ORD0072,2025-05-19,Customer_079,Hyderabad,Beauty,Sunscreen,5,2959,0.1,13315.5,10221.22,3094.28,Debit Card
+ORD0073,2025-12-20,Customer_048,Bengaluru,Fashion,T-Shirt,3,1229,0.2,2949.6,2821.53,128.07,Credit Card
+ORD0074,2025-02-21,Customer_050,Pune,Fashion,Bag,5,6477,0.2,25908.0,21342.92,4565.08,Debit Card
+ORD0075,2025-01-24,Customer_014,Delhi,Fashion,Jeans,3,365,0.2,876.0,567.18,308.82,Net Banking
+ORD0076,2025-08-29,Customer_123,Chennai,Home,Lamp,1,7399,0.0,7399.0,4825.77,2573.23,Cash on Delivery
+ORD0077,2025-02-03,Customer_103,Ahmedabad,Home,Lamp,3,7959,0.15,20295.45,12278.18,8017.27,Cash on Delivery
+ORD0078,2025-02-13,Customer_064,Delhi,Electronics,Headphones,2,6894,0.2,11030.4,10544.2,486.2,UPI
+ORD0079,2025-10-29,Customer_110,Hyderabad,Beauty,Face Wash,4,7692,0.15,26152.8,17513.33,8639.47,Debit Card
+ORD0080,2025-03-30,Customer_142,Bengaluru,Electronics,Headphones,2,2417,0.0,4834.0,2548.08,2285.92,UPI
+ORD0081,2025-01-17,Customer_060,Hyderabad,Fashion,T-Shirt,4,5897,0.2,18870.4,14647.53,4222.87,Debit Card
+ORD0082,2025-11-17,Customer_051,Mumbai,Home,Cookware,2,7818,0.1,14072.4,11200.82,2871.58,Cash on Delivery
+ORD0083,2025-03-26,Customer_079,Delhi,Electronics,Keyboard,3,7021,0.05,20009.85,10561.47,9448.38,Net Banking
+ORD0084,2025-05-20,Customer_129,Mumbai,Home,Cookware,4,5891,0.1,21207.6,16257.28,4950.32,Net Banking
+ORD0085,2025-11-06,Customer_065,Mumbai,Beauty,Perfume,5,576,0.15,2448.0,2017.04,430.96,UPI
+ORD0086,2025-03-31,Customer_121,Ahmedabad,Electronics,Keyboard,3,4970,0.0,14910.0,10570.19,4339.81,Net Banking
+ORD0087,2025-08-29,Customer_090,Delhi,Beauty,Sunscreen,5,3820,0.15,16235.0,14720.69,1514.31,Cash on Delivery
+ORD0088,2025-05-28,Customer_103,Mumbai,Home,Bedsheet,2,2951,0.15,5016.7,4061.18,955.52,Net Banking
+ORD0089,2025-07-26,Customer_132,Mumbai,Electronics,Smart Watch,3,2317,0.1,6255.9,3578.21,2677.69,UPI
+ORD0090,2025-09-13,Customer_114,Ahmedabad,Beauty,Perfume,2,4497,0.1,8094.6,5997.11,2097.49,UPI
+ORD0091,2025-11-19,Customer_062,Delhi,Fashion,Jeans,3,3839,0.15,9789.45,5947.7,3841.75,Credit Card
+ORD0092,2025-03-02,Customer_040,Hyderabad,Home,Bottle,1,2090,0.0,2090.0,1292.53,797.47,Cash on Delivery
+ORD0093,2025-03-16,Customer_099,Hyderabad,Home,Bedsheet,4,4118,0.05,15648.4,10163.82,5484.58,Credit Card
+ORD0094,2025-01-02,Customer_073,Pune,Fashion,T-Shirt,4,3034,0.2,9708.8,6798.0,2910.8,Debit Card
+ORD0095,2025-10-06,Customer_097,Chennai,Beauty,Face Wash,5,4217,0.1,18976.5,12223.65,6752.85,Cash on Delivery
+ORD0096,2025-07-30,Customer_012,Bengaluru,Home,Lamp,5,3387,0.05,16088.25,12477.77,3610.48,Debit Card
+ORD0097,2025-10-30,Customer_085,Hyderabad,Beauty,Perfume,2,4307,0.0,8614.0,4460.97,4153.03,UPI
+ORD0098,2025-12-02,Customer_040,Chennai,Beauty,Moisturizer,1,6168,0.05,5859.6,3719.26,2140.34,UPI
+ORD0099,2025-06-18,Customer_137,Jaipur,Beauty,Sunscreen,5,5924,0.15,25177.0,19992.05,5184.95,Cash on Delivery
+ORD0100,2025-05-28,Customer_059,Ahmedabad,Home,Cookware,5,810,0.05,3847.5,2710.86,1136.64,UPI
+ORD0101,2025-01-24,Customer_084,Mumbai,Beauty,Moisturizer,4,1612,0.1,5803.2,4842.62,960.58,UPI
+ORD0102,2025-10-17,Customer_047,Jaipur,Home,Bedsheet,4,1442,0.05,5479.6,3687.77,1791.83,Credit Card
+ORD0103,2025-10-26,Customer_037,Hyderabad,Fashion,T-Shirt,5,5846,0.05,27768.5,18394.44,9374.06,Credit Card
+ORD0104,2025-08-27,Customer_074,Chennai,Beauty,Sunscreen,3,5712,0.0,17136.0,12846.39,4289.61,Net Banking
+ORD0105,2025-08-06,Customer_065,Chennai,Fashion,T-Shirt,3,5063,0.1,13670.1,10202.17,3467.93,Cash on Delivery
+ORD0106,2025-07-03,Customer_148,Hyderabad,Home,Lamp,4,1123,0.05,4267.4,2670.09,1597.31,Debit Card
+ORD0107,2025-01-26,Customer_128,Hyderabad,Home,Bottle,3,316,0.2,758.4,701.07,57.33,Debit Card
+ORD0108,2025-12-04,Customer_036,Bengaluru,Fashion,Jeans,2,5336,0.1,9604.8,7292.49,2312.31,UPI
+ORD0109,2025-02-16,Customer_076,Chennai,Electronics,Mouse,1,4997,0.1,4497.3,3496.44,1000.86,Debit Card
+ORD0110,2025-07-07,Customer_136,Bengaluru,Beauty,Face Wash,2,6693,0.2,10708.8,9944.97,763.83,Net Banking
+ORD0111,2025-06-23,Customer_030,Pune,Home,Lamp,4,6856,0.1,24681.6,19305.61,5375.99,Cash on Delivery
+ORD0112,2025-07-22,Customer_004,Bengaluru,Electronics,Keyboard,4,7178,0.2,22969.6,16932.4,6037.2,Debit Card
+ORD0113,2025-07-10,Customer_028,Jaipur,Electronics,Smart Watch,3,5038,0.15,12846.9,10983.72,1863.18,Credit Card
+ORD0114,2025-08-26,Customer_078,Jaipur,Beauty,Moisturizer,5,2063,0.0,10315.0,6917.46,3397.54,Cash on Delivery
+ORD0115,2025-05-01,Customer_138,Ahmedabad,Electronics,Keyboard,1,2743,0.15,2331.55,1412.2,919.35,Credit Card
+ORD0116,2025-03-21,Customer_107,Jaipur,Beauty,Perfume,5,3683,0.2,14732.0,12939.87,1792.13,UPI
+ORD0117,2025-08-16,Customer_061,Pune,Beauty,Perfume,1,5904,0.1,5313.6,3218.75,2094.85,Debit Card
+ORD0118,2025-03-04,Customer_117,Jaipur,Electronics,Mouse,1,3511,0.1,3159.9,1885.21,1274.69,UPI
+ORD0119,2025-04-16,Customer_018,Ahmedabad,Fashion,T-Shirt,3,2245,0.05,6398.25,4822.89,1575.36,Net Banking
+ORD0120,2025-11-02,Customer_001,Bengaluru,Fashion,Shoes,3,6593,0.05,18790.05,14173.5,4616.55,Debit Card
+ORD0121,2025-07-03,Customer_061,Pune,Fashion,Shoes,2,1150,0.0,2300.0,1194.94,1105.06,Net Banking
+ORD0122,2025-09-27,Customer_030,Delhi,Home,Bottle,3,679,0.05,1935.15,1431.02,504.13,UPI
+ORD0123,2025-04-24,Customer_012,Jaipur,Beauty,Perfume,5,5113,0.0,25565.0,15737.86,9827.14,Net Banking
+ORD0124,2025-02-25,Customer_126,Ahmedabad,Home,Cookware,1,4173,0.15,3547.05,2536.69,1010.36,Cash on Delivery
+ORD0125,2025-11-16,Customer_150,Jaipur,Electronics,Headphones,5,1465,0.0,7325.0,3793.31,3531.69,Net Banking
+ORD0126,2025-12-26,Customer_030,Pune,Home,Cookware,4,4391,0.2,14051.2,10697.53,3353.67,Net Banking
+ORD0127,2025-07-24,Customer_107,Chennai,Fashion,Bag,2,3639,0.1,6550.2,5300.03,1250.17,UPI
+ORD0128,2025-08-31,Customer_018,Jaipur,Home,Cookware,3,3316,0.05,9450.6,6824.79,2625.81,UPI
+ORD0129,2025-10-12,Customer_016,Hyderabad,Electronics,Headphones,1,6349,0.1,5714.1,4593.7,1120.4,Net Banking
+ORD0130,2025-01-27,Customer_074,Hyderabad,Home,Bottle,3,7406,0.15,18885.3,16450.82,2434.48,Net Banking
+ORD0131,2025-09-04,Customer_058,Mumbai,Home,Bedsheet,5,4406,0.05,20928.5,11597.01,9331.49,UPI
+ORD0132,2025-10-15,Customer_143,Mumbai,Home,Bedsheet,3,4953,0.05,14116.05,10730.67,3385.38,UPI
+ORD0133,2025-06-29,Customer_002,Delhi,Home,Bottle,3,6006,0.1,16216.2,13629.92,2586.28,Credit Card
+ORD0134,2025-09-29,Customer_056,Mumbai,Fashion,Bag,2,6320,0.0,12640.0,6415.15,6224.85,Cash on Delivery
+ORD0135,2025-10-18,Customer_022,Jaipur,Beauty,Perfume,2,3281,0.1,5905.8,4570.29,1335.51,UPI
+ORD0136,2025-09-06,Customer_114,Ahmedabad,Fashion,Shoes,1,2479,0.15,2107.15,1682.2,424.95,Cash on Delivery
+ORD0137,2025-12-14,Customer_125,Mumbai,Home,Lamp,3,3771,0.0,11313.0,6391.55,4921.45,Net Banking
+ORD0138,2025-06-04,Customer_055,Bengaluru,Home,Bottle,4,5159,0.0,20636.0,9952.87,10683.13,Credit Card
+ORD0139,2025-03-31,Customer_034,Jaipur,Home,Bedsheet,1,313,0.15,266.05,220.38,45.67,Cash on Delivery
+ORD0140,2025-08-24,Customer_020,Mumbai,Fashion,Jeans,4,7309,0.0,29236.0,17859.27,11376.73,Debit Card
+ORD0141,2025-06-16,Customer_044,Hyderabad,Beauty,Perfume,3,1193,0.15,3042.15,1740.31,1301.84,Net Banking
+ORD0142,2025-10-29,Customer_103,Mumbai,Beauty,Sunscreen,4,7168,0.0,28672.0,15855.47,12816.53,Net Banking
+ORD0143,2025-02-09,Customer_131,Pune,Electronics,Smart Watch,3,2065,0.1,5575.5,4421.59,1153.91,UPI
+ORD0144,2025-04-12,Customer_045,Jaipur,Fashion,Jeans,2,2185,0.0,4370.0,2289.59,2080.41,Net Banking
+ORD0145,2025-08-18,Customer_145,Delhi,Fashion,T-Shirt,4,4050,0.2,12960.0,11469.0,1491.0,Net Banking
+ORD0146,2025-06-05,Customer_071,Delhi,Home,Bedsheet,4,809,0.15,2750.6,1982.58,768.02,Net Banking
+ORD0147,2025-07-08,Customer_074,Mumbai,Electronics,Mouse,3,4032,0.15,10281.6,5942.55,4339.05,UPI
+ORD0148,2025-10-20,Customer_049,Chennai,Electronics,Smart Watch,5,4790,0.0,23950.0,14727.34,9222.66,Debit Card
+ORD0149,2025-02-13,Customer_130,Ahmedabad,Beauty,Face Wash,4,1097,0.1,3949.2,3399.45,549.75,Credit Card
+ORD0150,2025-07-06,Customer_096,Chennai,Electronics,Keyboard,4,4543,0.2,14537.6,12046.98,2490.62,Debit Card
+ORD0151,2025-02-18,Customer_143,Jaipur,Beauty,Perfume,5,678,0.1,3051.0,1694.23,1356.77,Cash on Delivery
+ORD0152,2025-06-29,Customer_080,Delhi,Home,Bedsheet,3,917,0.2,2200.8,1868.16,332.64,Cash on Delivery
+ORD0153,2025-12-10,Customer_135,Pune,Fashion,T-Shirt,5,3335,0.1,15007.5,12071.96,2935.54,UPI
+ORD0154,2025-06-24,Customer_125,Ahmedabad,Beauty,Sunscreen,3,2780,0.05,7923.0,6383.03,1539.97,Credit Card
+ORD0155,2025-10-04,Customer_135,Delhi,Fashion,Shoes,1,2673,0.0,2673.0,1690.16,982.84,UPI
+ORD0156,2025-11-16,Customer_043,Hyderabad,Home,Lamp,2,1579,0.05,3000.1,2303.46,696.64,Cash on Delivery
+ORD0157,2025-08-18,Customer_060,Jaipur,Electronics,Smart Watch,2,3888,0.2,6220.8,4397.16,1823.64,Net Banking
+ORD0158,2025-08-25,Customer_073,Chennai,Fashion,Jeans,2,3263,0.2,5220.8,5059.82,160.98,Cash on Delivery
+ORD0159,2025-09-04,Customer_096,Bengaluru,Beauty,Face Wash,5,1383,0.1,6223.5,3427.45,2796.05,Net Banking
+ORD0160,2025-09-20,Customer_038,Pune,Electronics,Headphones,1,6501,0.05,6175.95,3652.5,2523.45,Cash on Delivery
+ORD0161,2025-07-22,Customer_129,Chennai,Electronics,Keyboard,3,7872,0.0,23616.0,14275.14,9340.86,Debit Card
+ORD0162,2025-02-20,Customer_086,Mumbai,Fashion,Bag,3,2089,0.0,6267.0,3607.32,2659.68,Credit Card
+ORD0163,2025-08-29,Customer_115,Pune,Fashion,T-Shirt,4,5952,0.05,22617.6,16847.79,5769.81,Net Banking
+ORD0164,2025-11-08,Customer_136,Ahmedabad,Electronics,Headphones,3,2016,0.05,5745.6,3898.79,1846.81,Cash on Delivery
+ORD0165,2025-11-24,Customer_118,Bengaluru,Electronics,Mouse,3,1248,0.0,3744.0,2064.94,1679.06,UPI
+ORD0166,2025-05-30,Customer_110,Ahmedabad,Electronics,Smart Watch,5,4960,0.05,23560.0,17249.97,6310.03,UPI
+ORD0167,2025-07-04,Customer_018,Hyderabad,Home,Lamp,2,5692,0.0,11384.0,7252.12,4131.88,Net Banking
+ORD0168,2025-05-10,Customer_005,Chennai,Electronics,Smart Watch,1,5457,0.15,4638.45,4225.42,413.03,Debit Card
+ORD0169,2025-06-20,Customer_035,Bengaluru,Electronics,Mouse,1,6570,0.2,5256.0,4602.65,653.35,UPI
+ORD0170,2025-03-11,Customer_017,Delhi,Home,Bedsheet,4,5946,0.15,20216.4,15923.88,4292.52,Cash on Delivery
+ORD0171,2025-06-11,Customer_080,Bengaluru,Electronics,Mouse,1,6730,0.05,6393.5,5018.81,1374.69,Net Banking
+ORD0172,2025-01-25,Customer_085,Pune,Beauty,Perfume,1,6420,0.05,6099.0,3632.65,2466.35,Debit Card
+ORD0173,2025-07-17,Customer_087,Hyderabad,Electronics,Mouse,4,6339,0.15,21552.6,18976.21,2576.39,Credit Card
+ORD0174,2025-02-10,Customer_111,Jaipur,Beauty,Perfume,5,2434,0.0,12170.0,8496.17,3673.83,Net Banking
+ORD0175,2025-06-06,Customer_115,Jaipur,Fashion,Jeans,1,905,0.1,814.5,613.84,200.66,Net Banking
+ORD0176,2025-06-30,Customer_112,Chennai,Beauty,Face Wash,3,3912,0.0,11736.0,8192.25,3543.75,Debit Card
+ORD0177,2025-03-15,Customer_113,Hyderabad,Electronics,Headphones,3,4453,0.05,12691.05,10230.81,2460.24,UPI
+ORD0178,2025-01-17,Customer_040,Bengaluru,Fashion,T-Shirt,3,3216,0.15,8200.8,7379.18,821.62,Cash on Delivery
+ORD0179,2025-07-23,Customer_081,Chennai,Home,Bedsheet,1,4951,0.05,4703.45,3162.89,1540.56,Debit Card
+ORD0180,2025-10-15,Customer_031,Ahmedabad,Fashion,T-Shirt,2,4338,0.2,6940.8,5171.73,1769.07,Debit Card
+ORD0181,2025-03-11,Customer_019,Bengaluru,Home,Cookware,5,2589,0.15,11003.25,6990.99,4012.26,Cash on Delivery
+ORD0182,2025-10-09,Customer_139,Mumbai,Fashion,Bag,3,5720,0.1,15444.0,11889.51,3554.49,Debit Card
+ORD0183,2025-04-13,Customer_036,Delhi,Home,Lamp,3,4417,0.05,12588.45,6842.93,5745.52,Credit Card
+ORD0184,2025-10-10,Customer_034,Jaipur,Beauty,Moisturizer,5,4938,0.1,22221.0,15313.28,6907.72,Net Banking
+ORD0185,2025-07-29,Customer_148,Pune,Electronics,Headphones,4,6123,0.15,20818.2,15618.76,5199.44,UPI
+ORD0186,2025-10-10,Customer_047,Mumbai,Fashion,Jeans,4,4066,0.2,13011.2,9487.68,3523.52,Credit Card
+ORD0187,2025-06-15,Customer_058,Mumbai,Beauty,Moisturizer,5,1503,0.1,6763.5,3978.42,2785.08,Debit Card
+ORD0188,2025-11-17,Customer_078,Pune,Home,Bottle,2,5452,0.2,8723.2,6131.7,2591.5,Net Banking
+ORD0189,2025-11-06,Customer_087,Delhi,Electronics,Keyboard,2,5646,0.2,9033.6,7861.38,1172.22,Net Banking
+ORD0190,2025-04-18,Customer_147,Mumbai,Electronics,Headphones,1,5504,0.2,4403.2,3078.92,1324.28,Cash on Delivery
+ORD0191,2025-12-17,Customer_104,Pune,Electronics,Smart Watch,3,4206,0.05,11987.1,9102.71,2884.39,Debit Card
+ORD0192,2025-04-15,Customer_088,Ahmedabad,Beauty,Moisturizer,2,3851,0.15,6546.7,4815.87,1730.83,Net Banking
+ORD0193,2025-09-21,Customer_144,Jaipur,Fashion,Jeans,3,3516,0.05,10020.6,7470.09,2550.51,UPI
+ORD0194,2025-02-19,Customer_013,Chennai,Home,Lamp,1,2441,0.15,2074.85,1353.23,721.62,Debit Card
+ORD0195,2025-06-10,Customer_049,Bengaluru,Beauty,Perfume,2,6914,0.1,12445.2,10511.01,1934.19,Credit Card
+ORD0196,2025-07-21,Customer_130,Chennai,Beauty,Perfume,3,4324,0.0,12972.0,6577.0,6395.0,Cash on Delivery
+ORD0197,2025-12-01,Customer_121,Jaipur,Fashion,Shoes,1,664,0.1,597.6,417.3,180.3,Debit Card
+ORD0198,2025-07-26,Customer_094,Hyderabad,Electronics,Headphones,2,7479,0.1,13462.2,10444.46,3017.74,UPI
+ORD0199,2025-09-16,Customer_116,Bengaluru,Beauty,Moisturizer,3,4782,0.1,12911.4,7202.55,5708.85,Net Banking
+ORD0200,2025-06-23,Customer_143,Delhi,Home,Bottle,1,3476,0.1,3128.4,2497.4,631.0,Debit Card
+ORD0201,2025-06-20,Customer_122,Hyderabad,Fashion,Shoes,5,579,0.0,2895.0,1423.4,1471.6,Net Banking
+ORD0202,2025-07-21,Customer_077,Delhi,Beauty,Face Wash,3,7879,0.2,18909.6,13604.49,5305.11,Net Banking
+ORD0203,2025-12-11,Customer_029,Pune,Home,Cookware,4,6932,0.0,27728.0,16373.59,11354.41,Cash on Delivery
+ORD0204,2025-01-27,Customer_150,Chennai,Home,Bottle,3,5620,0.2,13488.0,11014.47,2473.53,Cash on Delivery
+ORD0205,2025-02-26,Customer_049,Delhi,Fashion,Bag,2,508,0.2,812.8,776.69,36.11,UPI
+ORD0206,2025-11-10,Customer_121,Hyderabad,Beauty,Sunscreen,2,3632,0.05,6900.8,4381.01,2519.79,UPI
+ORD0207,2025-03-30,Customer_118,Jaipur,Fashion,Shoes,4,4554,0.15,15483.6,10458.28,5025.32,Net Banking
+ORD0208,2025-05-23,Customer_143,Pune,Home,Bedsheet,5,4216,0.05,20026.0,16172.6,3853.4,Debit Card
+ORD0209,2025-06-28,Customer_144,Pune,Fashion,Jeans,2,5904,0.15,10036.8,6790.93,3245.87,Debit Card
+ORD0210,2025-03-16,Customer_075,Hyderabad,Home,Bottle,4,6954,0.1,25034.4,21317.7,3716.7,UPI
+ORD0211,2025-04-20,Customer_052,Jaipur,Home,Bottle,4,5623,0.1,20242.8,15838.9,4403.9,Net Banking
+ORD0212,2025-01-26,Customer_136,Delhi,Home,Bedsheet,1,5293,0.2,4234.4,2920.6,1313.8,Credit Card
+ORD0213,2025-03-12,Customer_002,Mumbai,Fashion,T-Shirt,4,2955,0.15,10047.0,6030.13,4016.87,Net Banking
+ORD0214,2025-05-28,Customer_083,Chennai,Fashion,Bag,4,5579,0.05,21200.2,15772.35,5427.85,Debit Card
+ORD0215,2025-03-31,Customer_107,Bengaluru,Electronics,Headphones,5,6301,0.0,31505.0,23753.79,7751.21,Credit Card
+ORD0216,2025-01-05,Customer_077,Chennai,Electronics,Smart Watch,2,7922,0.1,14259.6,11772.46,2487.14,Net Banking
+ORD0217,2025-03-10,Customer_130,Pune,Electronics,Mouse,4,5503,0.2,17609.6,14028.15,3581.45,Cash on Delivery
+ORD0218,2025-04-06,Customer_004,Mumbai,Home,Lamp,3,1581,0.15,4031.55,3199.09,832.46,Debit Card
+ORD0219,2025-09-21,Customer_084,Delhi,Home,Lamp,5,7263,0.15,30867.75,26440.84,4426.91,UPI
+ORD0220,2025-01-04,Customer_067,Delhi,Beauty,Moisturizer,2,4161,0.1,7489.8,6330.94,1158.86,Cash on Delivery
+ORD0221,2025-01-06,Customer_067,Pune,Fashion,Bag,3,2723,0.2,6535.2,5692.69,842.51,Debit Card
+ORD0222,2025-09-15,Customer_080,Mumbai,Fashion,T-Shirt,4,2763,0.05,10499.4,6649.16,3850.24,UPI
+ORD0223,2025-11-07,Customer_096,Bengaluru,Home,Bedsheet,2,1344,0.15,2284.8,1413.77,871.03,Cash on Delivery
+ORD0224,2025-09-28,Customer_093,Bengaluru,Beauty,Face Wash,5,7402,0.0,37010.0,23599.5,13410.5,UPI
+ORD0225,2025-09-24,Customer_114,Bengaluru,Electronics,Headphones,5,4646,0.05,22068.5,12297.06,9771.44,UPI
+ORD0226,2025-09-20,Customer_107,Mumbai,Fashion,Bag,5,3899,0.0,19495.0,12009.5,7485.5,Cash on Delivery
+ORD0227,2025-04-22,Customer_149,Pune,Electronics,Smart Watch,1,3493,0.1,3143.7,2532.2,611.5,UPI
+ORD0228,2025-02-05,Customer_121,Jaipur,Electronics,Smart Watch,1,4683,0.0,4683.0,3560.84,1122.16,UPI
+ORD0229,2025-07-15,Customer_115,Delhi,Home,Cookware,2,6523,0.15,11089.1,7727.65,3361.45,Cash on Delivery
+ORD0230,2025-07-21,Customer_136,Delhi,Beauty,Moisturizer,3,1221,0.05,3479.85,2849.28,630.57,Credit Card
+ORD0231,2025-07-14,Customer_059,Ahmedabad,Fashion,T-Shirt,3,4042,0.2,9700.8,7363.37,2337.43,Credit Card
+ORD0232,2025-12-05,Customer_108,Delhi,Beauty,Sunscreen,3,1794,0.0,5382.0,2635.38,2746.62,Net Banking
+ORD0233,2025-11-03,Customer_013,Bengaluru,Electronics,Keyboard,1,1076,0.2,860.8,527.32,333.48,Credit Card
+ORD0234,2025-01-29,Customer_036,Chennai,Electronics,Smart Watch,2,4671,0.05,8874.9,6598.4,2276.5,Net Banking
+ORD0235,2025-03-15,Customer_134,Jaipur,Home,Lamp,5,5148,0.1,23166.0,14184.57,8981.43,Credit Card
+ORD0236,2025-03-31,Customer_110,Pune,Beauty,Sunscreen,1,4810,0.2,3848.0,3578.23,269.77,Net Banking
+ORD0237,2025-08-02,Customer_105,Jaipur,Beauty,Moisturizer,4,6687,0.2,21398.4,15396.69,6001.71,Credit Card
+ORD0238,2025-06-03,Customer_037,Delhi,Home,Cookware,5,4129,0.05,19612.75,15169.99,4442.76,Cash on Delivery
+ORD0239,2025-05-11,Customer_053,Hyderabad,Electronics,Smart Watch,5,4591,0.05,21807.25,13693.25,8114.0,Debit Card
+ORD0240,2025-07-13,Customer_011,Jaipur,Electronics,Smart Watch,1,4637,0.05,4405.15,2297.45,2107.7,UPI
+ORD0241,2025-01-08,Customer_055,Chennai,Fashion,Shoes,2,7372,0.1,13269.6,8418.18,4851.42,Credit Card
+ORD0242,2025-05-03,Customer_142,Bengaluru,Electronics,Smart Watch,5,6015,0.05,28571.25,18014.61,10556.64,Debit Card
+ORD0243,2025-07-04,Customer_132,Chennai,Home,Cookware,5,5564,0.1,25038.0,15927.69,9110.31,Cash on Delivery
+ORD0244,2025-07-31,Customer_012,Chennai,Beauty,Moisturizer,3,7740,0.05,22059.0,13727.93,8331.07,Net Banking
+ORD0245,2025-08-02,Customer_076,Ahmedabad,Fashion,Shoes,3,4782,0.2,11476.8,9378.6,2098.2,Credit Card
+ORD0246,2025-12-02,Customer_087,Bengaluru,Fashion,Jeans,4,4917,0.05,18684.6,12386.72,6297.88,Debit Card
+ORD0247,2025-10-07,Customer_126,Chennai,Beauty,Perfume,2,6252,0.1,11253.6,6636.87,4616.73,Credit Card
+ORD0248,2025-11-19,Customer_060,Mumbai,Electronics,Headphones,1,6511,0.0,6511.0,3930.81,2580.19,UPI
+ORD0249,2025-11-23,Customer_124,Bengaluru,Fashion,T-Shirt,5,3985,0.1,17932.5,9925.34,8007.16,Cash on Delivery
+ORD0250,2025-10-02,Customer_074,Hyderabad,Electronics,Headphones,1,387,0.2,309.6,269.61,39.99,UPI
+ORD0251,2025-11-14,Customer_135,Mumbai,Beauty,Face Wash,1,4545,0.05,4317.75,2510.16,1807.59,Debit Card
+ORD0252,2025-05-05,Customer_058,Hyderabad,Home,Bedsheet,1,3306,0.15,2810.1,2042.11,767.99,Debit Card
+ORD0253,2025-01-29,Customer_003,Mumbai,Electronics,Headphones,4,3356,0.15,11410.4,8669.36,2741.04,Credit Card
+ORD0254,2025-01-22,Customer_059,Hyderabad,Electronics,Smart Watch,3,4885,0.0,14655.0,10968.35,3686.65,Credit Card
+ORD0255,2025-10-16,Customer_009,Ahmedabad,Beauty,Sunscreen,1,5856,0.1,5270.4,4390.79,879.61,Credit Card
+ORD0256,2025-06-03,Customer_042,Bengaluru,Home,Bottle,5,1431,0.15,6081.75,5428.23,653.52,Net Banking
+ORD0257,2025-12-19,Customer_021,Jaipur,Fashion,Bag,4,6439,0.05,24468.2,18470.9,5997.3,Net Banking
+ORD0258,2025-11-11,Customer_102,Mumbai,Home,Bottle,4,2151,0.0,8604.0,5009.06,3594.94,Debit Card
+ORD0259,2025-07-12,Customer_111,Chennai,Electronics,Mouse,4,2118,0.1,7624.8,5472.16,2152.64,Credit Card
+ORD0260,2025-03-20,Customer_098,Pune,Beauty,Moisturizer,2,6091,0.0,12182.0,6147.18,6034.82,Credit Card
+ORD0261,2025-08-16,Customer_093,Jaipur,Beauty,Sunscreen,1,999,0.0,999.0,762.13,236.87,Debit Card
+ORD0262,2025-09-20,Customer_105,Mumbai,Electronics,Keyboard,2,3780,0.15,6426.0,4892.04,1533.96,UPI
+ORD0263,2025-06-16,Customer_099,Jaipur,Electronics,Headphones,5,1012,0.2,4048.0,3336.63,711.37,UPI
+ORD0264,2025-05-05,Customer_147,Hyderabad,Home,Cookware,1,6187,0.2,4949.6,4649.92,299.68,Net Banking
+ORD0265,2025-03-16,Customer_017,Delhi,Fashion,Bag,2,2452,0.1,4413.6,2748.8,1664.8,Credit Card
+ORD0266,2025-05-07,Customer_127,Hyderabad,Beauty,Sunscreen,3,4216,0.0,12648.0,7441.29,5206.71,Net Banking
+ORD0267,2025-06-20,Customer_098,Mumbai,Fashion,Bag,2,2745,0.0,5490.0,4197.91,1292.09,Debit Card
+ORD0268,2025-12-22,Customer_052,Hyderabad,Beauty,Sunscreen,5,1365,0.1,6142.5,3932.56,2209.94,Cash on Delivery
+ORD0269,2025-05-05,Customer_084,Hyderabad,Home,Lamp,3,2637,0.15,6724.35,6094.07,630.28,Cash on Delivery
+ORD0270,2025-10-07,Customer_047,Jaipur,Home,Cookware,1,7885,0.2,6308.0,4257.43,2050.57,Net Banking
+ORD0271,2025-02-05,Customer_105,Bengaluru,Electronics,Smart Watch,4,6784,0.1,24422.4,19792.58,4629.82,Cash on Delivery
+ORD0272,2025-07-13,Customer_019,Bengaluru,Fashion,Jeans,3,5645,0.05,16088.25,11762.56,4325.69,Cash on Delivery
+ORD0273,2025-10-02,Customer_022,Hyderabad,Beauty,Perfume,5,551,0.1,2479.5,1902.3,577.2,UPI
+ORD0274,2025-12-13,Customer_103,Delhi,Fashion,Jeans,5,612,0.2,2448.0,2371.75,76.25,Debit Card
+ORD0275,2025-09-23,Customer_143,Ahmedabad,Beauty,Moisturizer,1,2369,0.05,2250.55,1500.06,750.49,Net Banking
+ORD0276,2025-03-19,Customer_089,Jaipur,Fashion,Bag,4,4043,0.2,12937.6,11112.29,1825.31,UPI
+ORD0277,2025-03-14,Customer_090,Pune,Beauty,Moisturizer,4,7791,0.0,31164.0,16043.88,15120.12,Debit Card
+ORD0278,2025-08-13,Customer_116,Bengaluru,Home,Cookware,5,4206,0.1,18927.0,13098.51,5828.49,Debit Card
+ORD0279,2025-12-13,Customer_043,Ahmedabad,Electronics,Mouse,1,435,0.1,391.5,293.36,98.14,Credit Card
+ORD0280,2025-07-27,Customer_048,Jaipur,Fashion,Shoes,5,3742,0.15,15903.5,10282.21,5621.29,Credit Card
+ORD0281,2025-08-08,Customer_100,Ahmedabad,Beauty,Perfume,5,7484,0.05,35549.0,23008.53,12540.47,UPI
+ORD0282,2025-10-02,Customer_048,Pune,Fashion,Shoes,1,4979,0.0,4979.0,3584.14,1394.86,Debit Card
+ORD0283,2025-11-24,Customer_081,Chennai,Home,Lamp,1,2399,0.15,2039.15,1531.32,507.83,Net Banking
+ORD0284,2025-12-11,Customer_077,Mumbai,Beauty,Perfume,3,3133,0.15,7989.15,6252.3,1736.85,Net Banking
+ORD0285,2025-07-11,Customer_037,Jaipur,Electronics,Keyboard,1,2204,0.1,1983.6,1135.25,848.35,Net Banking
+ORD0286,2025-11-22,Customer_138,Delhi,Beauty,Perfume,5,3393,0.15,14420.25,9088.59,5331.66,Credit Card
+ORD0287,2025-11-14,Customer_014,Pune,Fashion,Bag,2,1782,0.1,3207.6,2610.97,596.63,Debit Card
+ORD0288,2025-09-16,Customer_127,Delhi,Electronics,Smart Watch,2,6928,0.15,11777.6,10657.32,1120.28,Cash on Delivery
+ORD0289,2025-04-23,Customer_075,Chennai,Beauty,Perfume,4,1620,0.0,6480.0,4209.53,2270.47,UPI
+ORD0290,2025-09-11,Customer_141,Pune,Home,Lamp,2,6645,0.15,11296.5,8634.45,2662.05,Net Banking
+ORD0291,2025-01-22,Customer_113,Pune,Electronics,Headphones,5,6994,0.1,31473.0,22472.18,9000.82,Net Banking
+ORD0292,2025-06-28,Customer_023,Mumbai,Fashion,Bag,2,2688,0.0,5376.0,3305.81,2070.19,Cash on Delivery
+ORD0293,2025-11-09,Customer_110,Bengaluru,Electronics,Keyboard,5,5895,0.1,26527.5,21761.82,4765.68,Credit Card
+ORD0294,2025-11-02,Customer_138,Bengaluru,Fashion,Shoes,1,4920,0.1,4428.0,3147.25,1280.75,Credit Card
+ORD0295,2025-12-14,Customer_025,Pune,Home,Bedsheet,5,2440,0.2,9760.0,9462.89,297.11,Credit Card
+ORD0296,2025-12-31,Customer_083,Pune,Beauty,Moisturizer,2,5996,0.05,11392.4,6654.4,4738.0,Credit Card
+ORD0297,2025-07-12,Customer_116,Delhi,Beauty,Perfume,5,5430,0.1,24435.0,18145.54,6289.46,UPI
+ORD0298,2025-01-02,Customer_024,Pune,Electronics,Smart Watch,3,3974,0.15,10133.7,6893.14,3240.56,Cash on Delivery
+ORD0299,2025-06-15,Customer_073,Hyderabad,Home,Bottle,2,3769,0.05,7161.1,4736.99,2424.11,Debit Card
+ORD0300,2025-08-24,Customer_005,Jaipur,Fashion,Bag,1,626,0.0,626.0,418.08,207.92,UPI
+ORD0301,2025-03-09,Customer_078,Chennai,Fashion,Bag,1,3754,0.05,3566.3,2923.27,643.03,Credit Card
+ORD0302,2025-11-29,Customer_043,Jaipur,Home,Bottle,3,925,0.1,2497.5,1885.2,612.3,UPI
+ORD0303,2025-01-01,Customer_055,Bengaluru,Beauty,Sunscreen,4,5619,0.0,22476.0,15533.38,6942.62,Cash on Delivery
+ORD0304,2025-12-23,Customer_088,Bengaluru,Electronics,Keyboard,5,5820,0.15,24735.0,14049.08,10685.92,UPI
+ORD0305,2025-02-22,Customer_027,Chennai,Beauty,Face Wash,1,2125,0.15,1806.25,1076.95,729.3,Debit Card
+ORD0306,2025-12-13,Customer_037,Delhi,Home,Bedsheet,4,6586,0.05,25026.8,17715.62,7311.18,UPI
+ORD0307,2025-03-19,Customer_106,Chennai,Electronics,Keyboard,3,6168,0.05,17578.8,12368.52,5210.28,Net Banking
+ORD0308,2025-07-16,Customer_090,Mumbai,Beauty,Face Wash,1,1396,0.0,1396.0,916.99,479.01,Cash on Delivery
+ORD0309,2025-11-04,Customer_073,Bengaluru,Home,Lamp,3,5530,0.0,16590.0,9198.33,7391.67,UPI
+ORD0310,2025-05-03,Customer_127,Bengaluru,Home,Lamp,4,2671,0.0,10684.0,7640.56,3043.44,Cash on Delivery
+ORD0311,2025-01-07,Customer_093,Chennai,Electronics,Keyboard,5,831,0.2,3324.0,3102.2,221.8,Debit Card
+ORD0312,2025-02-07,Customer_005,Hyderabad,Fashion,Bag,3,4725,0.05,13466.25,10047.49,3418.76,Net Banking
+ORD0313,2025-07-23,Customer_130,Pune,Electronics,Headphones,2,576,0.0,1152.0,880.82,271.18,Debit Card
+ORD0314,2025-03-20,Customer_072,Hyderabad,Beauty,Perfume,1,5497,0.2,4397.6,3525.21,872.39,UPI
+ORD0315,2025-11-21,Customer_017,Bengaluru,Home,Bottle,2,4644,0.1,8359.2,5546.97,2812.23,Debit Card
+ORD0316,2025-11-10,Customer_015,Ahmedabad,Beauty,Face Wash,2,956,0.15,1625.2,984.29,640.91,Debit Card
+ORD0317,2025-06-27,Customer_134,Ahmedabad,Fashion,T-Shirt,2,5996,0.0,11992.0,6345.56,5646.44,Net Banking
+ORD0318,2025-03-02,Customer_008,Jaipur,Home,Lamp,2,6392,0.1,11505.6,8947.28,2558.32,Debit Card
+ORD0319,2025-09-12,Customer_117,Mumbai,Beauty,Sunscreen,3,6085,0.2,14604.0,12199.08,2404.92,Net Banking
+ORD0320,2025-02-22,Customer_147,Chennai,Home,Bottle,5,1617,0.1,7276.5,4262.36,3014.14,UPI
+ORD0321,2025-07-16,Customer_039,Ahmedabad,Fashion,T-Shirt,1,2253,0.0,2253.0,1400.31,852.69,Credit Card
+ORD0322,2025-06-13,Customer_070,Bengaluru,Electronics,Smart Watch,3,2283,0.15,5821.65,5169.33,652.32,UPI
+ORD0323,2025-07-25,Customer_018,Ahmedabad,Home,Bottle,2,2078,0.2,3324.8,3218.51,106.29,Cash on Delivery
+ORD0324,2025-04-13,Customer_075,Jaipur,Home,Bedsheet,1,4780,0.15,4063.0,2305.83,1757.17,Net Banking
+ORD0325,2025-04-11,Customer_140,Chennai,Home,Lamp,3,5097,0.15,12997.35,11916.83,1080.52,Credit Card
+ORD0326,2025-12-22,Customer_003,Hyderabad,Fashion,T-Shirt,1,2158,0.2,1726.4,1260.11,466.29,Debit Card
+ORD0327,2025-08-03,Customer_126,Pune,Electronics,Smart Watch,1,1930,0.2,1544.0,1495.62,48.38,UPI
+ORD0328,2025-09-24,Customer_106,Mumbai,Fashion,Jeans,1,7797,0.05,7407.15,5841.41,1565.74,Debit Card
+ORD0329,2025-10-18,Customer_016,Mumbai,Beauty,Moisturizer,5,1343,0.15,5707.75,3373.95,2333.8,Cash on Delivery
+ORD0330,2025-07-21,Customer_084,Pune,Fashion,Shoes,3,7220,0.1,19494.0,16414.22,3079.78,Debit Card
+ORD0331,2025-10-27,Customer_028,Bengaluru,Beauty,Sunscreen,1,7979,0.05,7580.05,4155.73,3424.32,Credit Card
+ORD0332,2025-07-03,Customer_054,Chennai,Electronics,Keyboard,4,2822,0.15,9594.8,5827.1,3767.7,Cash on Delivery
+ORD0333,2025-06-05,Customer_011,Pune,Home,Cookware,1,990,0.05,940.5,715.06,225.44,Credit Card
+ORD0334,2025-12-13,Customer_077,Mumbai,Home,Lamp,2,3164,0.15,5378.8,4012.19,1366.61,Debit Card
+ORD0335,2025-08-25,Customer_027,Hyderabad,Fashion,T-Shirt,4,4804,0.2,15372.8,10664.03,4708.77,Credit Card
+ORD0336,2025-07-10,Customer_022,Ahmedabad,Electronics,Headphones,2,1320,0.05,2508.0,1919.55,588.45,Net Banking
+ORD0337,2025-02-17,Customer_085,Ahmedabad,Home,Bottle,1,1869,0.15,1588.65,1350.89,237.76,UPI
+ORD0338,2025-07-22,Customer_128,Ahmedabad,Electronics,Smart Watch,2,7820,0.2,12512.0,9539.57,2972.43,UPI
+ORD0339,2025-08-17,Customer_039,Delhi,Beauty,Perfume,3,2008,0.05,5722.8,3388.47,2334.33,UPI
+ORD0340,2025-02-14,Customer_072,Chennai,Fashion,Jeans,4,7481,0.2,23939.2,18663.88,5275.32,Cash on Delivery
+ORD0341,2025-07-15,Customer_092,Bengaluru,Fashion,Bag,5,2291,0.2,9164.0,8229.89,934.11,Cash on Delivery
+ORD0342,2025-11-02,Customer_057,Jaipur,Beauty,Sunscreen,4,2465,0.05,9367.0,4809.89,4557.11,UPI
+ORD0343,2025-03-23,Customer_026,Chennai,Home,Bottle,5,3178,0.2,12712.0,12392.32,319.68,Credit Card
+ORD0344,2025-03-30,Customer_046,Ahmedabad,Fashion,Jeans,2,4966,0.15,8442.2,5824.54,2617.66,Credit Card
+ORD0345,2025-04-07,Customer_127,Ahmedabad,Home,Bedsheet,3,4900,0.2,11760.0,7682.67,4077.33,Net Banking
+ORD0346,2025-04-23,Customer_006,Chennai,Home,Lamp,1,989,0.0,989.0,543.74,445.26,Net Banking
+ORD0347,2025-04-01,Customer_083,Jaipur,Beauty,Moisturizer,5,1900,0.05,9025.0,5531.16,3493.84,UPI
+ORD0348,2025-02-07,Customer_096,Delhi,Electronics,Keyboard,1,7184,0.2,5747.2,5303.23,443.97,Cash on Delivery
+ORD0349,2025-08-12,Customer_125,Pune,Electronics,Mouse,3,1367,0.05,3895.95,2869.49,1026.46,Debit Card
+ORD0350,2025-12-19,Customer_076,Bengaluru,Fashion,Jeans,5,6922,0.05,32879.5,20541.56,12337.94,Credit Card
+ORD0351,2025-11-10,Customer_057,Hyderabad,Fashion,T-Shirt,5,515,0.05,2446.25,1701.35,744.9,Net Banking
+ORD0352,2025-06-13,Customer_043,Delhi,Electronics,Smart Watch,3,6355,0.0,19065.0,10512.42,8552.58,UPI
+ORD0353,2025-06-29,Customer_066,Ahmedabad,Home,Cookware,3,1967,0.05,5605.95,4059.61,1546.34,UPI
+ORD0354,2025-07-31,Customer_127,Hyderabad,Electronics,Headphones,4,6251,0.15,21253.4,19271.35,1982.05,Cash on Delivery
+ORD0355,2025-12-18,Customer_058,Mumbai,Home,Cookware,4,6711,0.2,21475.2,18127.51,3347.69,Credit Card
+ORD0356,2025-02-23,Customer_019,Ahmedabad,Beauty,Moisturizer,3,414,0.1,1117.8,693.46,424.34,Debit Card
+ORD0357,2025-11-11,Customer_124,Delhi,Fashion,Bag,1,4731,0.0,4731.0,2750.53,1980.47,UPI
+ORD0358,2025-04-08,Customer_105,Hyderabad,Beauty,Face Wash,2,688,0.0,1376.0,797.16,578.84,Net Banking
+ORD0359,2025-10-09,Customer_126,Pune,Home,Bedsheet,2,1035,0.0,2070.0,1237.59,832.41,Credit Card
+ORD0360,2025-11-17,Customer_123,Ahmedabad,Electronics,Mouse,4,967,0.1,3481.2,2812.69,668.51,Credit Card
+ORD0361,2025-08-31,Customer_030,Bengaluru,Electronics,Headphones,2,5478,0.1,9860.4,8470.27,1390.13,Debit Card
+ORD0362,2025-07-09,Customer_098,Chennai,Beauty,Perfume,3,996,0.2,2390.4,1781.62,608.78,Debit Card
+ORD0363,2025-05-18,Customer_145,Ahmedabad,Fashion,Bag,3,3852,0.15,9822.6,6460.04,3362.56,UPI
+ORD0364,2025-10-29,Customer_059,Mumbai,Fashion,T-Shirt,3,6870,0.2,16488.0,12452.48,4035.52,Net Banking
+ORD0365,2025-05-01,Customer_122,Hyderabad,Electronics,Smart Watch,5,5878,0.15,24981.5,19156.82,5824.68,Debit Card
+ORD0366,2025-12-13,Customer_038,Ahmedabad,Electronics,Smart Watch,5,4929,0.2,19716.0,17747.73,1968.27,UPI
+ORD0367,2025-08-05,Customer_021,Delhi,Beauty,Face Wash,2,6872,0.05,13056.8,7117.41,5939.39,Cash on Delivery
+ORD0368,2025-10-12,Customer_102,Pune,Fashion,Shoes,3,7711,0.0,23133.0,11707.8,11425.2,Net Banking
+ORD0369,2025-08-03,Customer_029,Chennai,Home,Bedsheet,1,6693,0.2,5354.4,4392.43,961.97,Cash on Delivery
+ORD0370,2025-10-02,Customer_089,Mumbai,Fashion,Shoes,1,4859,0.0,4859.0,3477.7,1381.3,Cash on Delivery
+ORD0371,2025-05-22,Customer_104,Chennai,Home,Cookware,5,5238,0.15,22261.5,12865.57,9395.93,Credit Card
+ORD0372,2025-09-01,Customer_069,Hyderabad,Beauty,Moisturizer,3,5906,0.05,16832.1,8766.64,8065.46,Debit Card
+ORD0373,2025-12-17,Customer_026,Pune,Electronics,Mouse,3,2546,0.15,6492.3,5632.8,859.5,Credit Card
+ORD0374,2025-02-15,Customer_049,Chennai,Fashion,Jeans,3,2457,0.15,6265.35,4875.87,1389.48,Cash on Delivery
+ORD0375,2025-09-21,Customer_041,Chennai,Fashion,Bag,5,7354,0.1,33093.0,26706.24,6386.76,UPI
+ORD0376,2025-04-09,Customer_052,Delhi,Home,Cookware,5,7453,0.2,29812.0,18210.83,11601.17,UPI
+ORD0377,2025-05-21,Customer_095,Chennai,Fashion,T-Shirt,1,7770,0.1,6993.0,5372.1,1620.9,Cash on Delivery
+ORD0378,2025-04-01,Customer_122,Ahmedabad,Beauty,Moisturizer,2,3301,0.15,5611.7,4345.52,1266.18,Net Banking
+ORD0379,2025-07-17,Customer_013,Delhi,Home,Bedsheet,3,6385,0.0,19155.0,10832.55,8322.45,Credit Card
+ORD0380,2025-12-16,Customer_003,Bengaluru,Fashion,Shoes,2,2454,0.15,4171.8,3111.6,1060.2,Cash on Delivery
+ORD0381,2025-06-06,Customer_071,Ahmedabad,Fashion,Shoes,2,2317,0.2,3707.2,3343.55,363.65,Cash on Delivery
+ORD0382,2025-09-24,Customer_102,Chennai,Beauty,Sunscreen,3,2037,0.15,5194.35,3487.2,1707.15,Net Banking
+ORD0383,2025-06-02,Customer_028,Jaipur,Electronics,Headphones,5,5553,0.2,22212.0,18400.28,3811.72,Cash on Delivery
+ORD0384,2025-12-31,Customer_077,Pune,Electronics,Mouse,3,7307,0.1,19728.9,12239.46,7489.44,Credit Card
+ORD0385,2025-01-14,Customer_128,Ahmedabad,Fashion,Shoes,5,3560,0.1,16020.0,12179.24,3840.76,Debit Card
+ORD0386,2025-10-20,Customer_049,Hyderabad,Home,Cookware,4,6285,0.0,25140.0,16464.36,8675.64,Debit Card
+ORD0387,2025-10-13,Customer_047,Jaipur,Fashion,Bag,5,2709,0.05,12867.75,9917.54,2950.21,Debit Card
+ORD0388,2025-04-04,Customer_086,Delhi,Electronics,Smart Watch,3,6190,0.2,14856.0,13163.82,1692.18,UPI
+ORD0389,2025-10-27,Customer_076,Bengaluru,Fashion,Jeans,3,3694,0.1,9973.8,6555.06,3418.74,Cash on Delivery
+ORD0390,2025-04-10,Customer_129,Ahmedabad,Electronics,Smart Watch,5,5003,0.2,20012.0,12541.64,7470.36,UPI
+ORD0391,2025-04-13,Customer_088,Hyderabad,Beauty,Sunscreen,1,7383,0.05,7013.85,3848.09,3165.76,Cash on Delivery
+ORD0392,2025-11-20,Customer_046,Jaipur,Beauty,Face Wash,2,6631,0.0,13262.0,8305.65,4956.35,Debit Card
+ORD0393,2025-03-23,Customer_126,Chennai,Electronics,Headphones,3,1965,0.05,5600.25,3848.75,1751.5,UPI
+ORD0394,2025-01-20,Customer_137,Hyderabad,Fashion,Bag,4,3764,0.15,12797.6,8958.24,3839.36,Credit Card
+ORD0395,2025-11-17,Customer_064,Jaipur,Home,Bottle,5,1811,0.0,9055.0,6184.79,2870.21,Credit Card
+ORD0396,2025-03-27,Customer_017,Delhi,Home,Bedsheet,1,3392,0.2,2713.6,2227.19,486.41,UPI
+ORD0397,2025-12-18,Customer_035,Chennai,Home,Bedsheet,5,5135,0.2,20540.0,14926.18,5613.82,Debit Card
+ORD0398,2025-04-25,Customer_034,Bengaluru,Beauty,Sunscreen,2,7679,0.15,13054.3,7459.96,5594.34,Credit Card
+ORD0399,2025-11-24,Customer_066,Mumbai,Electronics,Keyboard,3,6075,0.0,18225.0,10799.36,7425.64,Net Banking
+ORD0400,2025-07-14,Customer_032,Mumbai,Electronics,Headphones,1,645,0.0,645.0,390.25,254.75,Net Banking
+ORD0401,2025-12-05,Customer_026,Delhi,Home,Cookware,2,5945,0.0,11890.0,6781.28,5108.72,Net Banking
+ORD0402,2025-02-28,Customer_028,Hyderabad,Home,Lamp,1,4440,0.2,3552.0,2288.02,1263.98,Cash on Delivery
+ORD0403,2025-06-01,Customer_042,Pune,Fashion,Shoes,5,1902,0.1,8559.0,6571.71,1987.29,UPI
+ORD0404,2025-02-15,Customer_029,Chennai,Beauty,Face Wash,3,2171,0.0,6513.0,3151.15,3361.85,Net Banking
+ORD0405,2025-11-26,Customer_060,Mumbai,Beauty,Face Wash,5,864,0.0,4320.0,3246.19,1073.81,Cash on Delivery
+ORD0406,2025-05-29,Customer_093,Chennai,Home,Bedsheet,1,1067,0.05,1013.65,791.97,221.68,Debit Card
+ORD0407,2025-03-29,Customer_085,Mumbai,Beauty,Moisturizer,1,329,0.05,312.55,223.39,89.16,Debit Card
+ORD0408,2025-07-25,Customer_103,Mumbai,Beauty,Sunscreen,3,6926,0.1,18700.2,11113.34,7586.86,Cash on Delivery
+ORD0409,2025-12-23,Customer_016,Chennai,Home,Cookware,4,5565,0.05,21147.0,11439.79,9707.21,Credit Card
+ORD0410,2025-07-14,Customer_092,Chennai,Electronics,Smart Watch,5,5807,0.15,24679.75,15515.67,9164.08,Net Banking
+ORD0411,2025-02-02,Customer_067,Chennai,Electronics,Keyboard,4,1175,0.15,3995.0,2877.37,1117.63,Debit Card
+ORD0412,2025-12-05,Customer_064,Jaipur,Electronics,Keyboard,5,4535,0.2,18140.0,11531.88,6608.12,Cash on Delivery
+ORD0413,2025-11-26,Customer_041,Delhi,Home,Cookware,5,7557,0.2,30228.0,18755.33,11472.67,Net Banking
+ORD0414,2025-06-19,Customer_072,Delhi,Beauty,Perfume,1,6405,0.15,5444.25,3690.5,1753.75,UPI
+ORD0415,2025-10-21,Customer_115,Hyderabad,Fashion,Bag,2,895,0.15,1521.5,1097.73,423.77,UPI
+ORD0416,2025-07-31,Customer_010,Jaipur,Beauty,Perfume,1,4324,0.0,4324.0,2208.67,2115.33,Net Banking
+ORD0417,2025-08-22,Customer_088,Pune,Electronics,Headphones,5,4856,0.05,23066.0,16422.48,6643.52,Debit Card
+ORD0418,2025-12-03,Customer_094,Chennai,Electronics,Keyboard,3,4838,0.2,11611.2,9579.03,2032.17,Cash on Delivery
+ORD0419,2025-05-30,Customer_141,Bengaluru,Electronics,Headphones,1,3046,0.1,2741.4,2220.43,520.97,Net Banking
+ORD0420,2025-07-29,Customer_028,Ahmedabad,Home,Bottle,2,4283,0.05,8137.7,6223.64,1914.06,Debit Card
+ORD0421,2025-04-08,Customer_087,Mumbai,Fashion,Shoes,4,2016,0.15,6854.4,5865.48,988.92,UPI
+ORD0422,2025-03-10,Customer_128,Mumbai,Beauty,Moisturizer,4,3996,0.2,12787.2,12257.44,529.76,UPI
+ORD0423,2025-03-30,Customer_033,Chennai,Electronics,Smart Watch,5,6648,0.05,31578.0,22854.01,8723.99,UPI
+ORD0424,2025-06-25,Customer_076,Hyderabad,Beauty,Sunscreen,4,5238,0.05,19904.4,11776.67,8127.73,Cash on Delivery
+ORD0425,2025-12-26,Customer_141,Hyderabad,Fashion,Shoes,5,5984,0.2,23936.0,17044.64,6891.36,Debit Card
+ORD0426,2025-12-11,Customer_034,Bengaluru,Fashion,Shoes,5,6102,0.1,27459.0,20929.35,6529.65,Credit Card
+ORD0427,2025-12-08,Customer_107,Jaipur,Home,Bottle,5,4185,0.2,16740.0,13626.18,3113.82,Net Banking
+ORD0428,2025-01-28,Customer_015,Ahmedabad,Home,Cookware,5,1122,0.0,5610.0,3333.8,2276.2,Credit Card
+ORD0429,2025-06-01,Customer_053,Pune,Home,Lamp,3,1449,0.0,4347.0,2987.16,1359.84,Net Banking
+ORD0430,2025-11-28,Customer_144,Chennai,Electronics,Mouse,1,5297,0.2,4237.6,3916.88,320.72,Cash on Delivery
+ORD0431,2025-12-17,Customer_081,Ahmedabad,Fashion,Jeans,4,3424,0.15,11641.6,10504.98,1136.62,Net Banking
+ORD0432,2025-11-21,Customer_095,Pune,Electronics,Headphones,2,5333,0.15,9066.1,7775.46,1290.64,Net Banking
+ORD0433,2025-03-30,Customer_132,Pune,Fashion,Shoes,4,1703,0.0,6812.0,3651.87,3160.13,UPI
+ORD0434,2025-10-27,Customer_066,Hyderabad,Beauty,Moisturizer,3,4809,0.1,12984.3,7487.9,5496.4,UPI
+ORD0435,2025-11-17,Customer_078,Delhi,Home,Cookware,1,1509,0.1,1358.1,994.53,363.57,Cash on Delivery
+ORD0436,2025-09-16,Customer_041,Jaipur,Home,Bottle,5,2051,0.05,9742.25,6524.05,3218.2,Cash on Delivery
+ORD0437,2025-06-19,Customer_093,Jaipur,Beauty,Moisturizer,2,7486,0.05,14223.4,10165.99,4057.41,Debit Card
+ORD0438,2025-11-25,Customer_063,Ahmedabad,Fashion,Bag,1,5729,0.1,5156.1,3515.89,1640.21,UPI
+ORD0439,2025-01-13,Customer_133,Mumbai,Home,Cookware,4,2351,0.2,7523.2,6556.4,966.8,Debit Card
+ORD0440,2025-02-12,Customer_025,Ahmedabad,Beauty,Perfume,3,7608,0.05,21682.8,13148.77,8534.03,Credit Card
+ORD0441,2025-04-16,Customer_138,Bengaluru,Electronics,Headphones,2,7335,0.15,12469.5,10719.36,1750.14,Cash on Delivery
+ORD0442,2025-02-07,Customer_014,Ahmedabad,Electronics,Keyboard,4,6122,0.1,22039.2,12032.57,10006.63,Credit Card
+ORD0443,2025-07-27,Customer_111,Bengaluru,Home,Bottle,3,3589,0.15,9151.95,6625.34,2526.61,Debit Card
+ORD0444,2025-10-27,Customer_012,Mumbai,Electronics,Smart Watch,5,298,0.2,1192.0,743.47,448.53,UPI
+ORD0445,2025-08-13,Customer_098,Pune,Home,Bottle,3,5218,0.0,15654.0,8835.98,6818.02,Cash on Delivery
+ORD0446,2025-10-07,Customer_076,Delhi,Electronics,Smart Watch,5,2051,0.05,9742.25,7219.79,2522.46,Credit Card
+ORD0447,2025-01-22,Customer_002,Ahmedabad,Home,Bedsheet,5,7416,0.2,29664.0,19371.04,10292.96,Net Banking
+ORD0448,2025-11-27,Customer_132,Pune,Beauty,Moisturizer,2,6380,0.1,11484.0,6935.33,4548.67,Credit Card
+ORD0449,2025-04-03,Customer_146,Bengaluru,Fashion,Shoes,5,7088,0.1,31896.0,19077.28,12818.72,UPI
+ORD0450,2025-10-25,Customer_125,Pune,Beauty,Moisturizer,1,2303,0.0,2303.0,1241.84,1061.16,Debit Card
+ORD0451,2025-04-10,Customer_082,Bengaluru,Home,Lamp,1,2585,0.2,2068.0,1294.94,773.06,Cash on Delivery
+ORD0452,2025-06-11,Customer_110,Pune,Beauty,Sunscreen,5,1498,0.2,5992.0,4868.94,1123.06,Credit Card
+ORD0453,2025-07-04,Customer_035,Bengaluru,Electronics,Mouse,2,6084,0.15,10342.8,6850.63,3492.17,Debit Card
+ORD0454,2025-02-25,Customer_045,Chennai,Beauty,Perfume,3,6596,0.1,17809.2,12389.1,5420.1,Net Banking
+ORD0455,2025-11-17,Customer_020,Delhi,Electronics,Mouse,5,1859,0.1,8365.5,6507.09,1858.41,UPI
+ORD0456,2025-10-06,Customer_139,Hyderabad,Electronics,Headphones,5,1992,0.0,9960.0,6428.96,3531.04,Cash on Delivery
+ORD0457,2025-05-29,Customer_035,Hyderabad,Fashion,Jeans,2,7552,0.2,12083.2,10572.32,1510.88,Cash on Delivery
+ORD0458,2025-11-11,Customer_043,Jaipur,Electronics,Smart Watch,5,336,0.05,1596.0,1233.78,362.22,Net Banking
+ORD0459,2025-03-16,Customer_124,Delhi,Fashion,Bag,2,4889,0.2,7822.4,6627.76,1194.64,Debit Card
+ORD0460,2025-01-22,Customer_053,Chennai,Electronics,Keyboard,2,764,0.1,1375.2,902.79,472.41,Net Banking
+ORD0461,2025-11-29,Customer_083,Chennai,Home,Cookware,4,7471,0.0,29884.0,14702.07,15181.93,UPI
+ORD0462,2025-12-01,Customer_020,Delhi,Home,Bedsheet,4,5604,0.15,19053.6,13216.23,5837.37,Net Banking
+ORD0463,2025-06-26,Customer_125,Bengaluru,Home,Cookware,5,3574,0.1,16083.0,12958.81,3124.19,Cash on Delivery
+ORD0464,2025-05-24,Customer_055,Chennai,Electronics,Keyboard,2,2134,0.0,4268.0,2707.46,1560.54,Credit Card
+ORD0465,2025-08-01,Customer_085,Jaipur,Fashion,Shoes,5,6126,0.0,30630.0,20777.34,9852.66,UPI
+ORD0466,2025-07-30,Customer_006,Chennai,Beauty,Perfume,2,5089,0.05,9669.1,6861.78,2807.32,Credit Card
+ORD0467,2025-10-21,Customer_038,Delhi,Electronics,Keyboard,2,5407,0.2,8651.2,5317.86,3333.34,UPI
+ORD0468,2025-11-23,Customer_005,Delhi,Fashion,Jeans,5,3571,0.2,14284.0,13762.15,521.85,Debit Card
+ORD0469,2025-07-30,Customer_037,Chennai,Electronics,Keyboard,5,4111,0.15,17471.75,10918.2,6553.55,Net Banking
+ORD0470,2025-02-05,Customer_059,Delhi,Fashion,Jeans,3,7805,0.15,19902.75,15429.55,4473.2,Cash on Delivery
+ORD0471,2025-09-16,Customer_108,Mumbai,Beauty,Face Wash,1,1907,0.2,1525.6,1407.13,118.47,Credit Card
+ORD0472,2025-09-30,Customer_129,Chennai,Electronics,Keyboard,5,5163,0.0,25815.0,19188.96,6626.04,UPI
+ORD0473,2025-12-14,Customer_111,Delhi,Electronics,Smart Watch,5,4667,0.0,23335.0,17480.03,5854.97,Net Banking
+ORD0474,2025-09-04,Customer_098,Ahmedabad,Beauty,Sunscreen,5,3764,0.05,17879.0,14331.93,3547.07,Debit Card
+ORD0475,2025-02-12,Customer_073,Delhi,Electronics,Smart Watch,3,4158,0.05,11850.3,9393.24,2457.06,Net Banking
+ORD0476,2025-03-02,Customer_134,Bengaluru,Beauty,Sunscreen,1,6059,0.0,6059.0,3958.93,2100.07,UPI
+ORD0477,2025-11-30,Customer_150,Jaipur,Beauty,Face Wash,4,3217,0.0,12868.0,6774.15,6093.85,Debit Card
+ORD0478,2025-07-31,Customer_142,Jaipur,Home,Cookware,5,2507,0.15,10654.75,8855.87,1798.88,Net Banking
+ORD0479,2025-06-07,Customer_148,Jaipur,Beauty,Face Wash,5,4795,0.15,20378.75,13333.3,7045.45,Debit Card
+ORD0480,2025-09-18,Customer_103,Mumbai,Beauty,Face Wash,2,3908,0.05,7425.2,3986.81,3438.39,Debit Card
+ORD0481,2025-08-30,Customer_112,Hyderabad,Electronics,Keyboard,1,6839,0.0,6839.0,4971.79,1867.21,UPI
+ORD0482,2025-07-16,Customer_103,Bengaluru,Electronics,Mouse,3,905,0.2,2172.0,1333.95,838.05,Net Banking
+ORD0483,2025-12-03,Customer_133,Delhi,Home,Bottle,4,3846,0.0,15384.0,8315.24,7068.76,Debit Card
+ORD0484,2025-12-02,Customer_001,Bengaluru,Fashion,T-Shirt,5,1638,0.0,8190.0,4815.08,3374.92,Credit Card
+ORD0485,2025-04-13,Customer_133,Hyderabad,Electronics,Mouse,3,5735,0.15,14624.25,10351.14,4273.11,UPI
+ORD0486,2025-05-22,Customer_058,Pune,Electronics,Headphones,5,7745,0.2,30980.0,22632.0,8348.0,Net Banking
+ORD0487,2025-09-17,Customer_028,Hyderabad,Fashion,Bag,5,288,0.1,1296.0,766.82,529.18,Net Banking
+ORD0488,2025-10-03,Customer_148,Jaipur,Electronics,Mouse,1,6827,0.2,5461.6,5236.4,225.2,Debit Card
+ORD0489,2025-08-23,Customer_118,Chennai,Beauty,Perfume,2,6455,0.1,11619.0,9919.68,1699.32,Net Banking
+ORD0490,2025-04-23,Customer_059,Mumbai,Electronics,Smart Watch,3,803,0.15,2047.65,1614.27,433.38,Debit Card
+ORD0491,2025-12-11,Customer_088,Ahmedabad,Beauty,Sunscreen,3,2283,0.1,6164.1,3478.63,2685.47,UPI
+ORD0492,2025-12-16,Customer_049,Jaipur,Fashion,Bag,3,2040,0.2,4896.0,3431.62,1464.38,Cash on Delivery
+ORD0493,2025-05-08,Customer_092,Bengaluru,Fashion,Shoes,3,1943,0.05,5537.55,3152.5,2385.05,Credit Card
+ORD0494,2025-10-05,Customer_011,Mumbai,Electronics,Headphones,4,5278,0.0,21112.0,14974.18,6137.82,Cash on Delivery
+ORD0495,2025-09-19,Customer_072,Chennai,Home,Bedsheet,5,7366,0.1,33147.0,23101.31,10045.69,Cash on Delivery
+ORD0496,2025-10-04,Customer_009,Ahmedabad,Fashion,Shoes,5,6797,0.15,28887.25,21189.51,7697.74,Net Banking
+ORD0497,2025-12-19,Customer_003,Delhi,Home,Cookware,4,1236,0.2,3955.2,3055.5,899.7,UPI
+ORD0498,2025-04-06,Customer_141,Mumbai,Fashion,Bag,3,3212,0.2,7708.8,7116.69,592.11,Debit Card
+ORD0499,2025-08-06,Customer_054,Chennai,Fashion,Jeans,5,3060,0.1,13770.0,8188.16,5581.84,Cash on Delivery
+ORD0500,2025-10-22,Customer_059,Hyderabad,Home,Bedsheet,3,3942,0.05,11234.7,7703.73,3530.97,UPI
+ORD0501,2025-03-18,Customer_122,Hyderabad,Home,Lamp,4,1856,0.05,7052.8,5345.36,1707.44,UPI
+ORD0502,2025-06-11,Customer_125,Chennai,Fashion,Bag,2,7567,0.2,12107.2,9688.71,2418.49,Debit Card
+ORD0503,2025-05-11,Customer_122,Hyderabad,Home,Bottle,1,5906,0.05,5610.7,2941.25,2669.45,UPI
+ORD0504,2025-05-12,Customer_089,Pune,Beauty,Sunscreen,3,3201,0.2,7682.4,6215.52,1466.88,UPI
+ORD0505,2025-11-29,Customer_138,Jaipur,Beauty,Moisturizer,5,1879,0.2,7516.0,6132.76,1383.24,Credit Card
+ORD0506,2025-07-15,Customer_074,Jaipur,Home,Bedsheet,5,4243,0.15,18032.75,15845.27,2187.48,Cash on Delivery
+ORD0507,2025-02-06,Customer_021,Jaipur,Fashion,Shoes,4,5421,0.2,17347.2,14126.94,3220.26,Credit Card
+ORD0508,2025-11-06,Customer_102,Jaipur,Home,Lamp,3,5599,0.1,15117.3,11642.51,3474.79,Debit Card
+ORD0509,2025-03-06,Customer_061,Chennai,Beauty,Sunscreen,4,1620,0.05,6156.0,4770.99,1385.01,Debit Card
+ORD0510,2025-08-31,Customer_141,Delhi,Electronics,Keyboard,4,1093,0.0,4372.0,2182.23,2189.77,UPI
+ORD0511,2025-12-02,Customer_100,Mumbai,Electronics,Smart Watch,1,2400,0.2,1920.0,1263.8,656.2,Debit Card
+ORD0512,2025-03-29,Customer_008,Pune,Fashion,Shoes,4,5382,0.05,20451.6,11181.28,9270.32,UPI
+ORD0513,2025-10-08,Customer_114,Chennai,Home,Bedsheet,4,7384,0.2,23628.8,22460.87,1167.93,Credit Card
+ORD0514,2025-06-27,Customer_124,Hyderabad,Fashion,Bag,5,5491,0.2,21964.0,15728.93,6235.07,Net Banking
+ORD0515,2025-06-05,Customer_003,Chennai,Fashion,T-Shirt,3,3246,0.15,8277.3,5433.24,2844.06,UPI
+ORD0516,2025-09-09,Customer_123,Pune,Fashion,Jeans,4,4633,0.0,18532.0,12719.09,5812.91,Debit Card
+ORD0517,2025-04-07,Customer_106,Pune,Electronics,Smart Watch,5,2144,0.0,10720.0,6908.65,3811.35,Net Banking
+ORD0518,2025-04-23,Customer_068,Bengaluru,Beauty,Perfume,2,6106,0.15,10380.2,8896.78,1483.42,UPI
+ORD0519,2025-07-31,Customer_049,Pune,Beauty,Face Wash,3,5562,0.2,13348.8,12058.01,1290.79,UPI
+ORD0520,2025-05-20,Customer_126,Pune,Fashion,Shoes,1,5467,0.15,4646.95,3637.3,1009.65,Credit Card
+ORD0521,2025-02-22,Customer_073,Delhi,Home,Bottle,1,4632,0.0,4632.0,2481.74,2150.26,Debit Card
+ORD0522,2025-04-22,Customer_088,Ahmedabad,Fashion,Bag,2,988,0.05,1877.2,957.21,919.99,Cash on Delivery
+ORD0523,2025-03-16,Customer_015,Jaipur,Home,Cookware,4,5959,0.0,23836.0,13802.82,10033.18,Debit Card
+ORD0524,2025-01-07,Customer_032,Chennai,Beauty,Moisturizer,2,1824,0.1,3283.2,2645.44,637.76,Credit Card
+ORD0525,2025-02-18,Customer_134,Bengaluru,Beauty,Perfume,1,1881,0.15,1598.85,1317.82,281.03,Credit Card
+ORD0526,2025-10-09,Customer_134,Pune,Beauty,Perfume,3,1549,0.0,4647.0,3268.78,1378.22,UPI
+ORD0527,2025-04-22,Customer_029,Pune,Home,Cookware,2,3202,0.0,6404.0,4733.18,1670.82,Credit Card
+ORD0528,2025-07-22,Customer_063,Ahmedabad,Beauty,Sunscreen,2,6757,0.1,12162.6,8857.2,3305.4,UPI
+ORD0529,2025-09-13,Customer_024,Delhi,Electronics,Smart Watch,3,6564,0.0,19692.0,10921.51,8770.49,Net Banking
+ORD0530,2025-02-24,Customer_033,Ahmedabad,Home,Bottle,3,5530,0.05,15760.5,11453.71,4306.79,Cash on Delivery
+ORD0531,2025-07-13,Customer_092,Jaipur,Fashion,Jeans,4,6256,0.05,23772.8,12171.82,11600.98,Credit Card
+ORD0532,2025-09-08,Customer_049,Chennai,Home,Bottle,4,4829,0.1,17384.4,12416.72,4967.68,Net Banking
+ORD0533,2025-10-11,Customer_042,Jaipur,Fashion,Jeans,4,2505,0.2,8016.0,7558.51,457.49,UPI
+ORD0534,2025-11-23,Customer_130,Pune,Fashion,Bag,3,4686,0.1,12652.2,8662.87,3989.33,Cash on Delivery
+ORD0535,2025-12-04,Customer_138,Jaipur,Fashion,T-Shirt,5,2206,0.1,9927.0,7680.2,2246.8,Cash on Delivery
+ORD0536,2025-06-14,Customer_029,Delhi,Fashion,Bag,5,2569,0.1,11560.5,7744.78,3815.72,UPI
+ORD0537,2025-09-06,Customer_050,Delhi,Electronics,Headphones,2,7405,0.0,14810.0,8006.64,6803.36,UPI
+ORD0538,2025-07-07,Customer_057,Chennai,Electronics,Smart Watch,5,5361,0.2,21444.0,14924.53,6519.47,Net Banking
+ORD0539,2025-11-24,Customer_016,Bengaluru,Electronics,Headphones,4,7855,0.0,31420.0,19493.53,11926.47,Debit Card
+ORD0540,2025-02-06,Customer_078,Ahmedabad,Beauty,Sunscreen,5,2427,0.2,9708.0,5972.8,3735.2,UPI
+ORD0541,2025-09-27,Customer_064,Mumbai,Fashion,T-Shirt,2,4605,0.15,7828.5,4944.28,2884.22,Net Banking
+ORD0542,2025-08-07,Customer_027,Mumbai,Fashion,Bag,5,3182,0.15,13523.5,10990.07,2533.43,Credit Card
+ORD0543,2025-06-30,Customer_081,Jaipur,Fashion,Bag,2,4623,0.2,7396.8,5666.91,1729.89,Net Banking
+ORD0544,2025-10-16,Customer_140,Hyderabad,Home,Bedsheet,4,7017,0.1,25261.2,18595.72,6665.48,Credit Card
+ORD0545,2025-01-18,Customer_073,Jaipur,Beauty,Sunscreen,4,3915,0.15,13311.0,7517.72,5793.28,Net Banking
+ORD0546,2025-06-11,Customer_006,Pune,Electronics,Keyboard,1,2710,0.05,2574.5,1475.45,1099.05,Debit Card
+ORD0547,2025-07-07,Customer_150,Ahmedabad,Fashion,T-Shirt,4,3163,0.05,12019.4,6598.3,5421.1,Credit Card
+ORD0548,2025-04-22,Customer_020,Pune,Fashion,Jeans,1,4923,0.15,4184.55,3203.49,981.06,Debit Card
+ORD0549,2025-06-03,Customer_010,Chennai,Beauty,Face Wash,5,6963,0.0,34815.0,22928.09,11886.91,Net Banking
+ORD0550,2025-03-03,Customer_059,Ahmedabad,Beauty,Moisturizer,3,3100,0.15,7905.0,5626.1,2278.9,Net Banking
+ORD0551,2025-10-17,Customer_039,Ahmedabad,Electronics,Smart Watch,3,4545,0.0,13635.0,7850.96,5784.04,Debit Card
+ORD0552,2025-02-16,Customer_057,Ahmedabad,Fashion,Shoes,4,3900,0.2,12480.0,10180.19,2299.81,Cash on Delivery
+ORD0553,2025-01-26,Customer_141,Delhi,Home,Cookware,2,3003,0.0,6006.0,3740.27,2265.73,Cash on Delivery
+ORD0554,2025-09-04,Customer_144,Hyderabad,Home,Bottle,5,3809,0.05,18092.75,13495.48,4597.27,Credit Card
+ORD0555,2025-02-06,Customer_069,Bengaluru,Beauty,Perfume,5,5296,0.2,21184.0,14666.58,6517.42,Cash on Delivery
+ORD0556,2025-06-14,Customer_089,Mumbai,Home,Bottle,4,3719,0.1,13388.4,8694.91,4693.49,Net Banking
+ORD0557,2025-08-14,Customer_012,Delhi,Electronics,Mouse,3,5298,0.15,13509.9,10600.58,2909.32,Credit Card
+ORD0558,2025-11-14,Customer_038,Delhi,Fashion,Jeans,1,1170,0.0,1170.0,646.91,523.09,Debit Card
+ORD0559,2025-04-18,Customer_138,Mumbai,Electronics,Mouse,3,3936,0.15,10036.8,5748.42,4288.38,Credit Card
+ORD0560,2025-12-09,Customer_005,Chennai,Fashion,Jeans,5,6229,0.05,29587.75,21444.0,8143.75,Cash on Delivery
+ORD0561,2025-11-13,Customer_070,Delhi,Electronics,Mouse,1,2576,0.05,2447.2,1846.36,600.84,UPI
+ORD0562,2025-12-04,Customer_093,Mumbai,Beauty,Moisturizer,4,5659,0.1,20372.4,15367.46,5004.94,UPI
+ORD0563,2025-02-20,Customer_081,Hyderabad,Electronics,Mouse,2,3368,0.2,5388.8,5206.82,181.98,Cash on Delivery
+ORD0564,2025-01-12,Customer_011,Bengaluru,Electronics,Keyboard,5,4001,0.2,16004.0,15161.89,842.11,Credit Card
+ORD0565,2025-12-17,Customer_091,Chennai,Home,Bedsheet,4,6348,0.05,24122.4,12328.11,11794.29,Debit Card
+ORD0566,2025-01-16,Customer_143,Pune,Home,Lamp,1,5376,0.1,4838.4,3997.61,840.79,Debit Card
+ORD0567,2025-07-15,Customer_134,Jaipur,Fashion,Shoes,4,5631,0.05,21397.8,11404.77,9993.03,Net Banking
+ORD0568,2025-11-06,Customer_085,Bengaluru,Fashion,Bag,5,1501,0.15,6379.25,5787.56,591.69,Cash on Delivery
+ORD0569,2025-06-08,Customer_135,Delhi,Fashion,Shoes,5,4684,0.05,22249.0,17302.14,4946.86,Credit Card
+ORD0570,2025-03-02,Customer_048,Delhi,Beauty,Face Wash,3,805,0.2,1932.0,1545.33,386.67,Debit Card
+ORD0571,2025-11-23,Customer_071,Jaipur,Fashion,T-Shirt,4,3618,0.1,13024.8,8869.91,4154.89,Credit Card
+ORD0572,2025-11-07,Customer_146,Delhi,Fashion,T-Shirt,2,464,0.2,742.4,617.2,125.2,Net Banking
+ORD0573,2025-09-02,Customer_035,Bengaluru,Fashion,Shoes,1,3193,0.0,3193.0,2191.81,1001.19,Net Banking
+ORD0574,2025-04-09,Customer_058,Delhi,Beauty,Sunscreen,4,4275,0.15,14535.0,8913.44,5621.56,UPI
+ORD0575,2025-02-03,Customer_046,Pune,Beauty,Moisturizer,4,2073,0.05,7877.4,5865.21,2012.19,Cash on Delivery
+ORD0576,2025-11-08,Customer_098,Chennai,Beauty,Sunscreen,2,3752,0.15,6378.4,5349.33,1029.07,Debit Card
+ORD0577,2025-05-06,Customer_133,Mumbai,Beauty,Moisturizer,4,3992,0.0,15968.0,11869.56,4098.44,Net Banking
+ORD0578,2025-08-14,Customer_102,Hyderabad,Beauty,Moisturizer,5,6518,0.0,32590.0,17499.37,15090.63,Debit Card
+ORD0579,2025-12-20,Customer_133,Delhi,Home,Cookware,4,2661,0.2,8515.2,8043.78,471.42,Credit Card
+ORD0580,2025-12-23,Customer_140,Mumbai,Beauty,Perfume,5,1177,0.05,5590.75,4199.65,1391.1,Credit Card
+ORD0581,2025-12-31,Customer_052,Jaipur,Beauty,Perfume,4,454,0.05,1725.2,1118.85,606.35,Cash on Delivery
+ORD0582,2025-12-28,Customer_116,Jaipur,Electronics,Mouse,2,6134,0.0,12268.0,6224.26,6043.74,Debit Card
+ORD0583,2025-03-29,Customer_086,Delhi,Electronics,Smart Watch,4,4758,0.15,16177.2,9386.05,6791.15,Net Banking
+ORD0584,2025-06-08,Customer_115,Delhi,Fashion,Shoes,2,6550,0.0,13100.0,7936.96,5163.04,Debit Card
+ORD0585,2025-01-07,Customer_118,Delhi,Fashion,T-Shirt,2,278,0.2,444.8,394.55,50.25,Cash on Delivery
+ORD0586,2025-08-21,Customer_105,Chennai,Beauty,Moisturizer,2,2026,0.2,3241.6,2746.61,494.99,Cash on Delivery
+ORD0587,2025-04-17,Customer_013,Bengaluru,Electronics,Headphones,5,2528,0.2,10112.0,8450.99,1661.01,Credit Card
+ORD0588,2025-11-05,Customer_077,Jaipur,Fashion,T-Shirt,1,1440,0.0,1440.0,979.34,460.66,Debit Card
+ORD0589,2025-11-09,Customer_147,Mumbai,Electronics,Headphones,4,1710,0.05,6498.0,4662.33,1835.67,Net Banking
+ORD0590,2025-07-14,Customer_018,Jaipur,Fashion,Bag,1,1012,0.1,910.8,583.77,327.03,Cash on Delivery
+ORD0591,2025-07-31,Customer_135,Chennai,Electronics,Mouse,2,1249,0.1,2248.2,1445.75,802.45,Credit Card
+ORD0592,2025-09-05,Customer_074,Mumbai,Fashion,T-Shirt,5,6227,0.2,24908.0,24165.64,742.36,Cash on Delivery
+ORD0593,2025-11-20,Customer_128,Jaipur,Home,Bedsheet,2,5282,0.2,8451.2,6643.9,1807.3,Cash on Delivery
+ORD0594,2025-11-17,Customer_031,Pune,Fashion,Shoes,2,262,0.0,524.0,255.29,268.71,Credit Card
+ORD0595,2025-04-19,Customer_003,Ahmedabad,Beauty,Perfume,3,3114,0.2,7473.6,6743.18,730.42,Credit Card
+ORD0596,2025-01-04,Customer_030,Mumbai,Home,Bedsheet,3,2709,0.2,6501.6,5241.9,1259.7,Debit Card
+ORD0597,2025-12-11,Customer_123,Ahmedabad,Home,Cookware,2,1839,0.1,3310.2,2685.48,624.72,Cash on Delivery
+ORD0598,2025-10-02,Customer_086,Chennai,Electronics,Keyboard,2,5388,0.15,9159.6,8056.33,1103.27,Cash on Delivery
+ORD0599,2025-01-10,Customer_054,Pune,Beauty,Moisturizer,5,6188,0.1,27846.0,20004.35,7841.65,Net Banking
+ORD0600,2025-07-12,Customer_137,Mumbai,Home,Bedsheet,2,2547,0.0,5094.0,2963.41,2130.59,Credit Card

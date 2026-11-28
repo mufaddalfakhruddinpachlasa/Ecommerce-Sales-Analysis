@@ -1,0 +1,28 @@
+Power BI DAX Measures
+======================
+
+Total Sales = SUM(orders[Sales])
+
+Total Profit = SUM(orders[Profit])
+
+Total Orders = DISTINCTCOUNT(orders[Order_ID])
+
+Total Quantity = SUM(orders[Quantity])
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+
+Average Discount % = AVERAGE(orders[Discount_Rate])
+
+Customers = DISTINCTCOUNT(orders[Customer])
+
+Sales LY =
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Sales YoY % =
+DIVIDE([Total Sales] - [Sales LY], [Sales LY], 0)
+
+Note: For time intelligence, create a proper Date table, mark it as the Date table,
+and relate Date[Date] to orders[Order_Date]. Format Profit Margin %, Average Discount %,
+and Sales YoY % as percentages.
